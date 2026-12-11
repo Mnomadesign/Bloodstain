@@ -1,0 +1,2 @@
+# Bloodstain
+Repo gladiadores 
